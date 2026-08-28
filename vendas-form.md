@@ -4,7 +4,7 @@
 
 ## Contexto
 
-Sistema web usado diariamente pelo time comercial (vendedores, supervisores e admin) de uma revenda Hapvida para: registrar vendas, gerenciar carteira de leads, atualizar status de propostas e acompanhar métricas de conversão. Em produção, atendendo o time comercial completo.
+Sistema web usado diariamente pelo time comercial (vendedores, supervisores e admin) de uma revenda de planos de saúde para: registrar vendas, gerenciar carteira de leads, atualizar status de propostas e acompanhar métricas de conversão. Em produção, atendendo o time comercial completo.
 
 ## Stack
 
