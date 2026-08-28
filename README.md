@@ -5,3 +5,4 @@ Documentação técnica de projetos reais em produção cujo código é privado 
 ## Projetos
 
 - [vendas-form](./vendas-form.md) — plataforma de gestão de leads e vendas para o time comercial de uma revenda Hapvida. Migração de fonte de dados (BigQuery → Postgres) sob produção viva, redesign de UI sem downtime, onboarding de features guiado.
+- [Monitor de Operações — Grafana + Prometheus](./monitor-grafana-prometheus.md) — observabilidade centralizada pra serviços e jobs de ETL: decisão de arquitetura, modelo de 3 camadas com Pushgateway, e um incidente real de corrupção silenciosa de script resolvido via backup + patch cirúrgico.
